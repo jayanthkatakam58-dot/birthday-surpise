@@ -264,41 +264,43 @@ const CONFIG = {
   introWish: "happiest birthday bangaram",
 
   // Supports line breaks (backticks) and Telugu / English text.
-  letterMessage: `[Happy Birthday Nanna!!🫂❤️‍🩹😘
-   Thank you so much bangaram🫶 nuvvu naa life loki vacchinandhuku nenu expect cheyyaledhu assalu nvu nannu intha care chesthu intha baga chusukuntavu anii endhukante andharilane nvu kuda untavu anukunna tharvathe thelisindhi nuvvu andharila kadhu special ani neetho travel chesthune naake theliyakunda mellaga nvu ante prema perigindhi andi ela ani mathram adagakandi cheppalenu meeru adugutharu kadha andi naaku idhi chesi pedathava,ala chusukuntava ani 
-chepthunna mimmalni life long happyga,meeru elanti situation lo unna mee cheyyi pattukuni meeku thodu ga untanu andi 🫂🫠❣️ mee amma garuu ippati varaku entha baga chusukunnaro thelidhu kani nenu ala mimmalni chusukovadaniki try chesthanu andi🤌❤️‍🩹  na side nundi meeku eppudu kudaa oka maata raanivva kunda chusukunta andi okaru mimmalni ane situation theesukuraanu andi 🤍🫂✨️ naa familyki nenu entha importance isthano mee family ni kuda nenu na family anukoni alane importance isthanu andi 🥹💝 meeru antu untaru kadha na situation emi baledhu malli okasarii alochinchi decision theesukoo ani 
+  // IMPORTANT: the message must start with ` and end with ` followed by a comma.
+  letterMessage: `Happy Birthday Nanna!!🫂❤️‍🩹😘
+Thank you so much bangaram🫶 nuvvu naa life loki vacchinandhuku nenu expect cheyyaledhu assalu nvu nannu intha care chesthu intha baga chusukuntavu anii endhukante andharilane nvu kuda untavu anukunna tharvathe thelisindhi nuvvu andharila kadhu special ani neetho travel chesthune naake theliyakunda mellaga nvu ante prema perigindhi andi ela ani mathram adagakandi cheppalenu meeru adugutharu kadha andi naaku idhi chesi pedathava,ala chusukuntava ani
+chepthunna mimmalni life long happyga,meeru elanti situation lo unna mee cheyyi pattukuni meeku thodu ga untanu andi 🫂🫠❣️ mee amma garuu ippati varaku entha baga chusukunnaro thelidhu kani nenu ala mimmalni chusukovadaniki try chesthanu andi🤌❤️‍🩹  na side nundi meeku eppudu kudaa oka maata raanivva kunda chusukunta andi okaru mimmalni ane situation theesukuraanu andi 🤍🫂✨️ naa familyki nenu entha importance isthano mee family ni kuda nenu na family anukoni alane importance isthanu andi 🥹💝 meeru antu untaru kadha na situation emi baledhu malli okasarii alochinchi decision theesukoo ani
 Nenuu eppudu kuda mee situation chusi ante money alantivi chusi raaledhu andi meeku unna manchi manasu chusi love chesanu andi meeru nannu baga chusukuntaru ane nammakam andi 🩵🫶 aa nammakam chaalu kadha andi inka emi kavaali cheppandi nenuu mimmalni manaspoorthiga love chesanuu andi kani adhi meeku ela cheppalo naake theliyatledhu anthey andi and once again thank you so much for coming into my life Aniiii....🫂🫀😘✨️
 
 Once again Happy Birthday bangaram 🫀🫂🤗
 Love you so much nanna 😘🫂🤍
 Miss you so much nanna 🫂🥺❤️‍🩹
-Jagrattha bangaram 💝🫶✨️]
+Jagrattha bangaram 💝🫶✨️
 
 నా బంగారం,
-      నా భావాలను సరిగ్గా చెప్పలేకపోవచ్చు. కానీ నువ్వు నాకు చాలా ప్రత్యేకమైన వ్యక్తివి. ❤️
+నా భావాలను సరిగ్గా చెప్పలేకపోవచ్చు. కానీ నువ్వు నాకు చాలా ప్రత్యేకమైన వ్యక్తివి. ❤️
 
-      మన జ్ఞాపకాలన్నీ నా హృదయంలో ఎప్పటికీ ఉంటాయి.
-      
-      మన భవిష్యత్తు మరిన్ని నవ్వులు, అందమైన క్షణాలతో నిండిపోవాలని కోరుకుంటున్నాను. 🥹❤️
+మన జ్ఞాపకాలన్నీ నా హృదయంలో ఎప్పటికీ ఉంటాయి.
 
-      నిన్ను కలిసినందుకు ఎప్పటికీ సంతోషంగా ఉంటాను. 🫶🏻
+మన భవిష్యత్తు మరిన్ని నవ్వులు, అందమైన క్షణాలతో నిండిపోవాలని కోరుకుంటున్నాను. 🥹❤️
 
-  // Exactly 5 questions. answer = index (0-based) of the correct option.
+నిన్ను కలిసినందుకు ఎప్పటికీ సంతోషంగా ఉంటాను. 🫶🏻`,
+
+  // Exactly 5 questions. answer = index (0-based) of the correct option: 0 = first, 1 = second...
   quizQuestions: [
-    { q: "Mana edharilo evaru ekkuva comfortale ga feel iyaruu?",        options: ["anil", "srija"], answer: 1, right: "avunu mirey ekkuva comfortable! 🥹", wrong: "Aww, na kanna ekkuva mirey comfortable ga feel iyaru !" },
-    { q: "manalo evaru first good moring text pedatharu?",   options: [ "anil", "srija"], answer: 1, right: "Obviously 😌", wrong: "na kanna ekkuva sarulu mirey pedatharu!" },
-    { q: "mana edharam first meet iyana place?",        options: ["chodavaram", "Hyderabad", "Vizag", "vijaynagaram"], answer: 3, right: "abho ani baganey gurthunayii!", wrong: "vizay lo" },
-    { q: "edharilo evaru ekkuva caring ga untaru?",         options: ["anil", "srija", "edharu",], answer: 1, right: "avunu miru chaia baga care cheystaru", wrong: "na kanna ekkuva mirey care cheystaru." },
-    { q: "manam first favourite memory enti?",         options: ["meeting", "office", "temple", "beach"], answer: 4, right: "beach  ♾️", wrong: "kucham alochinchadi." }
+    { q: "Mana edharilo evaru ekkuva comfortale ga feel iyaruu?", options: ["anil", "srija"], answer: 1, right: "avunu mirey ekkuva comfortable! 🥹", wrong: "Aww, na kanna ekkuva mirey comfortable ga feel iyaru !" },
+    { q: "manalo evaru first good moring text pedatharu?", options: ["anil", "srija"], answer: 1, right: "Obviously 😌", wrong: "na kanna ekkuva sarulu mirey pedatharu!" },
+    { q: "mana edharam first meet iyana place?", options: ["chodavaram", "Hyderabad", "Vizag", "vijaynagaram"], answer: 3, right: "abho ani baganey gurthunayii!", wrong: "vizay lo" },
+    { q: "edharilo evaru ekkuva caring ga untaru?", options: ["anil", "srija", "edharu"], answer: 1, right: "avunu miru chaala baga care cheystaru", wrong: "na kanna ekkuva mirey care cheystaru." },
+    { q: "manam first favourite memory enti?", options: ["meeting", "office", "temple", "beach"], answer: 3, right: "beach ♾️", wrong: "kucham alochinchadi." }
   ],
 
   // Exactly 5 photos. Relative paths (photos/1.jpg) or URLs.
+  // Do NOT put a plain " inside a caption. Use ' or no quotes at all.
   treePhotos: [
-    { src: "photos1.jpg", caption: "It's never about the place, it's always about the person beside you",   date: "09 Jul 2026" },
-    { src: "photos2.jpg", caption: "Your hand in mine, that's my favourite place to be",   date: "03 Dec 2026" },
-    { src: "photos3.jpg", caption: "Beach sunset 🌅 – "With you, even sunsets feel like forever", date: " Dec 2026" },
-    { src: "photos4.jpg", caption: " "Every little moment with you becomes a beautiful memory",  date: "04 Dec 2026" },
-    { src: "photos5.jpg", caption: "One smile, two hearts, countless memories.",  date: "03 Dec 2026" }
+    { src: "photos1.jpg", caption: "It's never about the place, it's always about the person beside you", date: "09 Jul 2026" },
+    { src: "photos2.jpg", caption: "Your hand in mine, that's my favourite place to be", date: "03 Dec 2026" },
+    { src: "photos3.jpg", caption: "Beach sunset 🌅 With you, even sunsets feel like forever", date: "Dec 2026" },
+    { src: "photos4.jpg", caption: "Every little moment with you becomes a beautiful memory", date: "04 Dec 2026" },
+    { src: "photos5.jpg", caption: "One smile, two hearts, countless memories.", date: "03 Dec 2026" }
   ],
   treeSeed: 7,                            // change the number for a different tree shape
 
